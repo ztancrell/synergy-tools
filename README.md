@@ -79,9 +79,10 @@ Windows builds are described in each tool's docs.
 
 ## CI and releases
 
-`ci.yml` tests and builds the crate on every push to a branch other than `main` and on every
-pull request, in three jobs: `linux`,
-`windows` and `macos`. Warnings fail CI (`RUSTFLAGS=-D warnings`). The `macos` job also uploads a
+`ci.yml` tests and builds the crate on every push to a branch other than `main`, on pull requests
+from other repos (a branch of this repo is already built by its push), and by hand (`workflow_dispatch`),
+in three jobs: `linux`, `windows` and `macos`. Pushes that change only docs (`*.md`, `docs/`,
+`LICENSE`) skip it, and a newer push to the same branch cancels the older run. Warnings fail CI (`RUSTFLAGS=-D warnings`). The `macos` job also uploads a
 universal binary (arm64 + x86_64); all three jobs upload their binary as a workflow artifact
 (`synergy-tools-linux-x86_64`, `synergy-tools-windows-x86_64`, `synergy-tools-macos-universal`).
 
@@ -99,6 +100,8 @@ commit, title `latest (<short hash>)`), which `synergy-tools update` downloads. 
 the Cargo version plus that short hash (`build.rs`), so update can tell two builds apart.
 
 Superseded: `ci.yml` running on pushes to `main` too; `release.yml` builds `main` now.
+
+Superseded: `ci.yml` running on every pull request and docs-only push; see the first paragraph.
 
 Superseded: per-tool tags `audio-v*` / `dragndrop-v*` and their workflows; one `v*` tag now
 (`.github/workflows/release.yml`).
