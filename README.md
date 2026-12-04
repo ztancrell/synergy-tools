@@ -93,7 +93,7 @@ to a GitHub Release; the tag must match the Cargo version. The binaries are unsi
 the quarantine flag (`xattr -d com.apple.quarantine synergy-tools-macos-universal`, see
 [files.md](docs/files.md#macos)); Windows users get SmartScreen (More info > Run anyway).
 
-Every push to `main` that changes the program (`src/**`, `build.rs`, `Cargo.toml`, `Cargo.lock`,
+Every push to `main` that changes the program (`src/**`, `assets/**`, `build.rs`, `Cargo.toml`, `Cargo.lock`,
 the workflows) runs `release.yml`: it builds with `ci.yml` (so `main` is built once, not twice) and
 publishes the same three assets to the rolling `latest` release (tag `latest` force-moved to the
 commit, title `latest (<short hash>)`), which `synergy-tools update` downloads. `--version` prints
