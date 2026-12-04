@@ -8,7 +8,7 @@ on:
     tags: ['v*']
     branches: [main]
     # Only when the program changed (docs pushes don't). GitHub ignores paths for tag pushes.
-    paths: [src/**, build.rs, Cargo.toml, Cargo.lock, .github/workflows/**]
+    paths: [src/**, assets/**, build.rs, Cargo.toml, Cargo.lock, .github/workflows/**]
   workflow_dispatch:
 
 concurrency:
