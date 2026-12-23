@@ -1,5 +1,7 @@
 # synergy-tools
 
+> *AI-assisted*: I direct, test and ship; AI helps with the work. [My other projects and their tags](https://github.com/ztancrell)
+
 Small tools that fill gaps in [Synergy 3](https://symless.com/synergy), which shares keyboard
 and mouse between computers but not audio or file drag-and-drop.
 
