@@ -1,7 +1,6 @@
 # synergy-tools
 
-> [!NOTE]
-> **AI-assisted** <sup>[About my tags](https://github.com/ztancrell)</sup>
+[![AI-assisted](https://raw.githubusercontent.com/ztancrell/ztancrell/main/imgs/ai-assisted.svg)](https://github.com/ztancrell)
 
 Small tools that fill gaps in [Synergy 3](https://symless.com/synergy), which shares keyboard
 and mouse between computers but not audio or file drag-and-drop.
